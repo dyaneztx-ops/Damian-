@@ -104,7 +104,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col gap-3 py-6 text-xs leading-relaxed md:flex-row md:items-center md:justify-between">
           <p>
-            © {year} {site.brandName}. {site.agentName}, REALTOR®, TX License #{site.licenseNumber}. Brokerage:{" "}
+            © {year} {site.agentName}, REALTOR®, TX License #{site.licenseNumber}. Brokerage:{" "}
             {[
               site.brokerage.name,
               filled(site.brokerage.licenseNumber) && `License #${site.brokerage.licenseNumber}`,
