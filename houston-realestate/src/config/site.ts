@@ -35,7 +35,7 @@ export const site = {
   licenseNumber: "857656",
   brokerage: {
     name: "Keller Williams Realty The Woodlands",
-    licenseNumber: "[BROKER LICENSE #]",
+    licenseNumber: "467749", // KWWD LLC (Keller Williams Realty The Woodlands), per TREC license certificate
     phone: "(281) 364-1588",
     email: "[BROKER EMAIL]",
     address: "2201 Lake Woodlands Dr., The Woodlands, TX 77380",
