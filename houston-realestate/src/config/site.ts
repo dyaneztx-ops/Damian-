@@ -12,7 +12,8 @@ import { photos } from "./photos";
 
 export const site = {
   // ---- Brand ----
-  brandName: "Damian Yanez Real Estate", // [CONFIRM BRAND NAME]
+  // TREC: no separate "Real Estate" business name unless your broker registers it as an assumed name.
+  brandName: "Damian Yanez, REALTOR® · Keller Williams Realty The Woodlands",
   agentName: "Damian Yanez",
   agentFirstName: "Damian",
   title: "Licensed Texas REALTOR®",
