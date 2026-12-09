@@ -97,7 +97,7 @@ export default function AboutPage() {
             <h2 className="mt-2 font-display text-3xl font-semibold text-navy">Coffee lover and foodie.</h2>
             <p className="mt-3 text-lg text-muted">
               When I&apos;m not looking at houses, I&apos;m probably trying a new restaurant or coffee shop. I&apos;ve eaten and
-              sipped my way across Greater Houston, from The Woodlands to Pearland.
+              sipped my way across Greater Houston, from The Woodlands to Tomball.
             </p>
             <p className="mt-4 text-lg font-semibold text-navy">
               Need a spot to grab a bite or a great cup of coffee? Ask me. I always have a recommendation.

@@ -3,9 +3,9 @@ import { getNeighborhoods } from "@/lib/content";
 import { CtaBand, NeighborhoodCard, PageHero, Section } from "@/components/Sections";
 
 export const metadata = pageMeta({
-  title: "Houston Neighborhoods & Suburbs | Homes for Sale by Area",
+  title: "The Woodlands & North Houston Neighborhoods | Homes for Sale by Area",
   description:
-    "Explore Houston neighborhoods and suburbs: Houston Heights, Katy, Cypress, Sugar Land, Pearland, The Woodlands, Spring, Humble, Missouri City, and League City homes for sale.",
+    "Explore The Woodlands, Spring, Conroe, Magnolia, Tomball, Cypress, Humble and Houston Heights: homes for sale, prices and what each area is like.",
   path: "/neighborhoods",
 });
 

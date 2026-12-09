@@ -36,7 +36,7 @@ export const site = {
   brokerage: {
     name: "Keller Williams Realty The Woodlands",
     licenseNumber: "[BROKER LICENSE #]",
-    phone: "[BROKER PHONE]",
+    phone: "(281) 364-1588",
     email: "[BROKER EMAIL]",
     address: "2201 Lake Woodlands Dr., The Woodlands, TX 77380",
     // TREC "Information About Brokerage Services" (your brokerage's filled-out IABS, hosted by HAR)
