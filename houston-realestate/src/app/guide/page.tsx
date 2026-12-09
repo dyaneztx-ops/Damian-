@@ -7,7 +7,7 @@ import { GuideSignup } from "@/components/GuideSignup";
 export const metadata = pageMeta({
   title: "Free Houston Neighborhood Guide (PDF)",
   description:
-    "Download the free Houston Neighborhood Guide: compare the Heights, Katy, Cypress, Sugar Land, Pearland, The Woodlands and more by price, commute, and lifestyle.",
+    "Download the free Houston Neighborhood Guide: compare The Woodlands, Spring, Conroe, Magnolia, Tomball and more by price, commute, and lifestyle.",
   path: "/guide",
   image: "/images/guide-cover.svg",
 });

@@ -64,7 +64,7 @@ export const investorFields: Field[] = [
     options: ["First investment", "1–2 properties", "3+ properties"],
     width: "half",
   },
-  { name: "areas", label: "Target areas", placeholder: "e.g. Pearland, Spring, inside the Beltway" },
+  { name: "areas", label: "Target areas", placeholder: "e.g. Spring, Conroe, The Woodlands" },
   { name: "message", label: "Goals (cash flow target, timeline, etc.)", type: "textarea" },
 ];
 
@@ -101,7 +101,7 @@ export const landlordFields: Field[] = [
 
 export const tenantFields: Field[] = [
   ...contact,
-  { name: "areas", label: "Areas you'd like to live", placeholder: "e.g. Katy, Cypress, Heights", width: "half" },
+  { name: "areas", label: "Areas you'd like to live", placeholder: "e.g. The Woodlands, Magnolia, Tomball", width: "half" },
   { name: "budget", label: "Monthly budget", placeholder: "e.g. $2,000", width: "half" },
   {
     name: "move_date",
